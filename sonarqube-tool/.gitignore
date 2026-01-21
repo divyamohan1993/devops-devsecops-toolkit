@@ -1,0 +1,21 @@
+# ============================================================================
+# SonarQube DevSecOps - Git Ignore Configuration
+# ============================================================================
+
+# Downloaded/Installed Components
+sonarqube-server/
+sonar-scanner/
+jdk/
+
+# Runtime Data
+data/
+temp/
+logs/
+*.log
+
+# OS & Editor Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

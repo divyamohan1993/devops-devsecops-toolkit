@@ -1,0 +1,75 @@
+# ============================================================================
+# DevOps & DevSecOps Toolkit - Git Ignore Configuration
+# ============================================================================
+# This file excludes all dynamically created files and directories
+# Only scripts, documentation, and configuration are tracked
+# ============================================================================
+
+# =========================
+# Legacy/Old Files (to be removed from root)
+# =========================
+
+# Old SonarQube files that have been moved to sonarqube-tool/
+/sonarqube-server/
+/sonar-scanner/
+/jdk/
+/data/
+/logs/
+/temp/
+
+# =========================
+# Each Tool Has Its Own .gitignore
+# =========================
+
+# See individual tool folders for their specific ignores:
+# - sonarqube-tool/.gitignore
+# - jenkins/.gitignore
+# - trivy/.gitignore
+# - owasp-zap/.gitignore
+# - monitoring/.gitignore
+# - vault/.gitignore
+
+# =========================
+# OS & Editor Files
+# =========================
+
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+*~
+
+# =========================
+# IDE & Editor Files
+# =========================
+
+.vscode/
+*.code-workspace
+.idea/
+*.iml
+*.ipr
+*.iws
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# =========================
+# Logs & Temp Files
+# =========================
+
+*.log
+*.backup
+*.bak
+*.orig
+*.tmp
+
+# =========================
+# General Data (if any at root)
+# =========================
+
+config.json

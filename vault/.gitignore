@@ -1,0 +1,24 @@
+# ============================================================================
+# HashiCorp Vault - Git Ignore Configuration
+# ============================================================================
+
+# Downloaded/Installed Components
+vault-bin/
+
+# Runtime Data & SECRETS (CRITICAL!)
+data/
+config/
+temp/
+logs/
+*.log
+
+# NEVER commit secret keys!
+.vault-init-keys
+*.hcl
+
+# OS & Editor Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

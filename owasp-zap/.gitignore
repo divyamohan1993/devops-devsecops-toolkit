@@ -1,0 +1,21 @@
+# ============================================================================
+# OWASP ZAP - Git Ignore Configuration
+# ============================================================================
+
+# Downloaded/Installed Components
+zap-server/
+jdk/
+
+# Runtime Data
+data/
+temp/
+logs/
+reports/
+*.log
+
+# OS & Editor Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
